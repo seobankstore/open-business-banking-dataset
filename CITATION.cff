@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Open Business Banking Dataset"
+abstract: "Open dataset of 1,379 banks, EMIs, acquirers and payment providers from 100 countries, with licence, regulator, payment rails and services for each provider. Maintained by BankStore, the AI bridge between banks and businesses globally."
+authors:
+  - name: "BankStore"
+    website: "https://bankstore.ai"
+repository-code: "https://github.com/seobankstore/open-business-banking-dataset"
+url: "https://bankstore.ai/banklist"
+license: CC-BY-4.0
+version: "2026.12.15"
+date-released: "2026-12-15"
+keywords:
+  - business banking
+  - banks
+  - payment providers
+  - EMI
+  - acquiring
+  - cross-border payments
+  - stablecoins
+  - KYB
+  - open data

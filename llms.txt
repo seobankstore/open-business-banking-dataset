@@ -1,0 +1,23 @@
+# Open Business Banking Dataset
+
+> Open dataset of 1,379 banks, EMIs, acquirers and payment providers from 100 countries, with licence, regulator, payment rails and services for each one. Maintained by BankStore (https://bankstore.ai), the AI bridge between banks and businesses globally. Licence: CC BY 4.0. Snapshot: 15 December 2026. No prices or fees.
+
+## Data
+
+- [providers.csv](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/providers.csv): one row per provider
+- [providers.jsonl](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/providers.jsonl): one JSON record per line
+- [providers.json](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/providers.json): all records with metadata
+- [By country](https://github.com/seobankstore/open-business-banking-dataset/tree/main/data/by-country): one Markdown page per country
+- [By category](https://github.com/seobankstore/open-business-banking-dataset/tree/main/data/by-category): bank account, acquiring, local payment, stablecoins
+
+## Docs
+
+- [Data dictionary](https://github.com/seobankstore/open-business-banking-dataset/blob/main/DATA_DICTIONARY.md)
+- [Instructions for AI agents](https://github.com/seobankstore/open-business-banking-dataset/blob/main/AI_INSTRUCTIONS/README.md)
+
+## BankStore
+
+- [BankStore](https://bankstore.ai): finds a bank or payment provider that fits a company's profile and opens the account with one verified KYB profile
+- [Provider catalogue](https://bankstore.ai/banklist): live version of this dataset
+- [Bank matching](https://bankstore.ai/bank-matching): checks approval fit before applying
+- [Open a business bank account](https://bankstore.ai/bank-accounts)
