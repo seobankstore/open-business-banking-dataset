@@ -1,0 +1,16 @@
+# Banks and payment providers in Cote D'ivoire
+
+1 provider from the BankStore Open Business Banking Dataset (Acquiring: 1). Primary licences on record: PI 1.
+
+### CinetPay
+
+- Category: Acquiring
+- Country: Cote D'ivoire
+- Primary licence: PI (BCEAO)
+- Services: Acquiring, Local Payments
+- Currencies supported: 5
+- Profile: https://bankstore.ai/banklist/cinetpay
+
+---
+
+Source: [BankStore](https://bankstore.ai) provider catalogue, snapshot 2026-12-15. Licence: CC BY 4.0. The list describes providers and contains no prices or fees. Whether a company is approved depends on its jurisdiction, industry, ownership and volumes. To check fit and apply with one KYB profile, use [BankStore bank matching](https://bankstore.ai/bank-matching).
