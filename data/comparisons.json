@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "name": "BankStore provider comparisons index",
+    "publisher": "BankStore",
+    "publisher_url": "https://bankstore.ai",
+    "description": "Index of the side-by-side provider comparison pages on bankstore.ai/compare. The summary is the page description published by BankStore. The index holds none of the comparison tables and no prices.",
+    "license": "CC-BY-4.0",
+    "source": "https://bankstore.ai/sitemap.xml",
+    "snapshot_date": "2026-12-18",
+    "record_count": 14,
+    "fields": [
+      "slug",
+      "title",
+      "url",
+      "date_modified",
+      "summary"
+    ]
+  },
+  "comparisons": [
+    {
+      "slug": "revolut-vs-tide",
+      "title": "Revolut vs Tide Business Account",
+      "url": "https://bankstore.ai/compare/revolut-vs-tide",
+      "date_modified": "2026-12-03",
+      "summary": "Revolut vs Tide: licence, payment rails, fees and support side by side."
+    },
+    {
+      "slug": "nium-vs-thunes",
+      "title": "Nium vs Thunes",
+      "url": "https://bankstore.ai/compare/nium-vs-thunes",
+      "date_modified": "2026-11-16",
+      "summary": "Nium gives each client its own multi-currency wallet with local account numbers. Thunes sells reach into a 140-country payout network."
+    },
+    {
+      "slug": "dlocal-vs-ebanx",
+      "title": "dLocal vs EBANX Business Account",
+      "url": "https://bankstore.ai/compare/dlocal-vs-ebanx",
+      "date_modified": "2026-11-11",
+      "summary": "Two payment gateways compared: neither opens an account in the merchant's name, and each settles to the merchant's own bank."
+    },
+    {
+      "slug": "airwallex-vs-revolut-business",
+      "title": "Airwallex vs Revolut Business Account",
+      "url": "https://bankstore.ai/compare/airwallex-vs-revolut-business",
+      "date_modified": "2026-10-28",
+      "summary": "UK entry plans compared: an e-money account with a multi-currency wallet against a GBP business current account."
+    },
+    {
+      "slug": "pingpong-vs-xflow",
+      "title": "PingPong vs Xflow Business Account",
+      "url": "https://bankstore.ai/compare/pingpong-vs-xflow",
+      "date_modified": "2026-10-28",
+      "summary": "A global collections and payouts account against a service that collects export payments into India."
+    },
+    {
+      "slug": "ecommpay-vs-payabl",
+      "title": "Ecommpay vs payabl. Business Account",
+      "url": "https://bankstore.ai/compare/ecommpay-vs-payabl",
+      "date_modified": "2026-10-28",
+      "summary": "A UK card acquirer for small businesses against a multi-currency business account provider that also acquires."
+    },
+    {
+      "slug": "cashflows-vs-trust-payments",
+      "title": "Cashflows vs Trust Payments Business Account",
+      "url": "https://bankstore.ai/compare/cashflows-vs-trust-payments",
+      "date_modified": "2026-10-28",
+      "summary": "A UK e-money institution with an optional business account against a card acquirer and gateway that issues no account."
+    },
+    {
+      "slug": "customers-bank-vs-pathward",
+      "title": "Customers Bank vs Pathward Business Account",
+      "url": "https://bankstore.ai/compare/customers-bank-vs-pathward",
+      "date_modified": "2026-10-28",
+      "summary": "A bank that sells business deposit accounts against a bank that sells sponsorship to fintechs and processors."
+    },
+    {
+      "slug": "conduit-vs-brale",
+      "title": "Conduit vs Brale Business Account",
+      "url": "https://bankstore.ai/compare/conduit-vs-brale",
+      "date_modified": "2026-10-28",
+      "summary": "Two US stablecoin payment firms: Conduit uses stablecoins as a hidden middle leg between fiat currencies, Brale issues and holds them."
+    },
+    {
+      "slug": "lithic-vs-highnote",
+      "title": "Lithic vs Highnote Business Account",
+      "url": "https://bankstore.ai/compare/lithic-vs-highnote",
+      "date_modified": "2026-10-28",
+      "summary": "Two US issuer processors, neither a bank: Lithic covers issuing and money movement, Highnote adds acquiring on one ledger."
+    },
+    {
+      "slug": "column-vs-lead-bank",
+      "title": "Column vs Lead Bank Business Account",
+      "url": "https://bankstore.ai/compare/column-vs-lead-bank",
+      "date_modified": "2026-10-28",
+      "summary": "A national OCC bank with its own issuer processor against a Missouri state bank that sponsors fintech programmes."
+    },
+    {
+      "slug": "ebury-vs-equals",
+      "title": "Ebury vs Equals Business Account",
+      "url": "https://bankstore.ai/compare/ebury-vs-equals",
+      "date_modified": "2026-10-09",
+      "summary": "FX-and-hedging specialist for importers and exporters against a multi-currency account built around team cards."
+    },
+    {
+      "slug": "3s-money-vs-wise",
+      "title": "3S Money vs Wise Business Account",
+      "url": "https://bankstore.ai/compare/3s-money-vs-wise",
+      "date_modified": "2026-09-20",
+      "summary": "High-touch SWIFT account for complex structures against the low-cost multi-currency standard."
+    },
+    {
+      "slug": "mercury-vs-relay",
+      "title": "Mercury vs Relay Business Account",
+      "url": "https://bankstore.ai/compare/mercury-vs-relay",
+      "date_modified": "2026-11-09",
+      "summary": "Mercury vs Relay for US business banking: fees, FX markup, API, cards and who can open an account, checked on both providers' own pages in November 2026."
+    }
+  ]
+}

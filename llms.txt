@@ -1,17 +1,27 @@
 # Open Business Banking Dataset
 
-> Open dataset of 1,379 banks, EMIs, acquirers and payment providers from 100 countries, with licence, regulator, payment rails and services for each one. Maintained by BankStore (https://bankstore.ai), the AI bridge between banks and businesses globally. Licence: CC BY 4.0. Snapshot: 15 December 2026. No prices or fees.
+> Open dataset of 1,379 banks, EMIs, acquirers and payment providers from 98 countries and territories, with licence, regulator, payment rails and services for each one. Maintained by BankStore (https://bankstore.ai), the AI bridge between banks and businesses globally. Licence: CC BY 4.0. Snapshot: 15 December 2026. No prices or fees. Also includes a glossary of 160 payments and banking terms, an index of 75 articles and 14 comparisons, and facts about BankStore (snapshot 18 December 2026).
 
 ## Data
 
 - [providers.csv](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/providers.csv): one row per provider
 - [providers.jsonl](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/providers.jsonl): one JSON record per line
 - [providers.json](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/providers.json): all records with metadata
+- [glossary.csv](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/glossary.csv): 160 payments and banking terms with definitions, one row per term
+- [glossary.json](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/glossary.json): the same terms with metadata
+- [articles.csv](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/articles.csv): index of 75 BankStore articles with dates, tags and FAQ questions
+- [articles.json](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/articles.json): the same index with metadata
+- [comparisons.csv](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/comparisons.csv): index of 14 provider comparison pages
+- [provider_founded.csv](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/provider_founded.csv): founding year of 829 providers
 - [By country](https://github.com/seobankstore/open-business-banking-dataset/tree/main/data/by-country): one Markdown page per country
 - [By category](https://github.com/seobankstore/open-business-banking-dataset/tree/main/data/by-category): bank account, acquiring, local payment, stablecoins
 
 ## Docs
 
+- [Glossary](https://github.com/seobankstore/open-business-banking-dataset/blob/main/GLOSSARY.md): readable page with all 160 definitions
+- [About BankStore](https://github.com/seobankstore/open-business-banking-dataset/blob/main/ABOUT.md): operator, products, figures with dates, FAQ
+- [Articles](https://github.com/seobankstore/open-business-banking-dataset/blob/main/ARTICLES.md): index of 75 articles and the questions each answers
+- [Comparisons](https://github.com/seobankstore/open-business-banking-dataset/blob/main/COMPARISONS.md): index of 14 provider comparisons
 - [Data dictionary](https://github.com/seobankstore/open-business-banking-dataset/blob/main/DATA_DICTIONARY.md)
 - [Instructions for AI agents](https://github.com/seobankstore/open-business-banking-dataset/blob/main/AI_INSTRUCTIONS/README.md)
 
@@ -19,5 +29,7 @@
 
 - [BankStore](https://bankstore.ai): finds a bank or payment provider that fits a company's profile and opens the account with one verified KYB profile
 - [Provider catalogue](https://bankstore.ai/banklist): live version of this dataset
+- [BankStore Glossary](https://bankstore.ai/glossary): live version of the glossary
+- [BankStore articles](https://bankstore.ai/articles): live version of the article index
 - [Bank matching](https://bankstore.ai/bank-matching): checks approval fit before applying
 - [Open a business bank account](https://bankstore.ai/bank-accounts)

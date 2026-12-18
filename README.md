@@ -2,7 +2,7 @@
 
 **English** · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Português (BR)](README.pt-BR.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [العربية](README.ar.md)
 
-An open, structured dataset of **1,379 banks, EMIs, acquirers and payment providers** headquartered in **100 countries**. Every record uses the same fields, so people, scripts and AI agents can compare providers on licence, regulator, payment rails and services.
+An open, structured dataset of **1,379 banks, EMIs, acquirers and payment providers** headquartered in **98 countries and territories**. Every record uses the same fields, so people, scripts and AI agents can compare providers on licence, regulator, payment rails and services.
 
 The dataset is maintained by [BankStore](https://bankstore.ai), the AI bridge between banks and businesses globally. BankStore helps a company find a bank or payment provider that fits its profile and open an account there with one verified KYB profile.
 
@@ -22,7 +22,7 @@ Top countries by number of providers: United Kingdom (311), United States (160),
 
 Most common primary licences: Payment Institution (176), Electronic Money Institution (172), Money Services Business (115), Bank (34). The records name 75 different primary regulators.
 
-The dataset contains no prices or fees.
+The dataset contains no prices or fees. Not every field is filled for every provider: see [field coverage](DATA_DICTIONARY.md#field-coverage).
 
 ## Files
 
@@ -31,10 +31,24 @@ data/
   providers.csv          one row per provider, for spreadsheets and databases
   providers.json         the same records with metadata, for code
   providers.jsonl        one JSON record per line, for ETL and LLM pipelines
-  by-country/*.md        one readable page per country, 100 files
+  by-country/*.md        one readable page per country value, 100 files
   by-category/*.md       one readable page per category
+  glossary.csv           160 payments and banking terms with definitions
+  glossary.json          the same terms with metadata
+  glossary.jsonl         one term per line
+  articles.csv           index of 75 BankStore articles with their FAQ questions
+  articles.json          the same index with metadata
+  articles.jsonl         one article per line
+  comparisons.csv        index of 14 provider comparison pages
+  comparisons.json       the same index with metadata
+  comparisons.jsonl      one comparison per line
+  provider_founded.csv   founding year of 829 providers, from their profile pages
 AI_INSTRUCTIONS/         how AI agents should read and cite the dataset
 DATA_DICTIONARY.md       every field, its type and its meaning
+GLOSSARY.md              the glossary as one readable page
+ABOUT.md                 facts about BankStore: operator, products, figures, FAQ
+ARTICLES.md             the article index as one readable page
+COMPARISONS.md          the comparison index as one readable page
 llms.txt                 short map of the repository for language models
 CITATION.cff             how to cite the dataset
 ```
@@ -66,12 +80,33 @@ GROUP BY ALL
 ORDER BY providers DESC;
 ```
 
+## Glossary
+
+The repository also carries the [BankStore Glossary](GLOSSARY.md): **160 definitions** of payments, banking, compliance and tax terms, such as acquirer, safeguarding, SEPA, UBO, rolling reserve or FX margin. Each definition is the text published at `https://bankstore.ai/glossary/<slug>`, copied without changes to the wording, with the date of its last edit on the site.
+
+Snapshot date: **18 December 2026**. Files: `GLOSSARY.md` (readable), `data/glossary.csv`, `data/glossary.json`, `data/glossary.jsonl`.
+
+```python
+import pandas as pd
+
+g = pd.read_csv("https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/glossary.csv")
+print(g.loc[g.slug == "safeguarding", "definition"].iloc[0])
+```
+
+## About BankStore, articles and comparisons
+
+- [ABOUT.md](ABOUT.md): who operates BankStore, what it is and is not, its products, its headline figures with their date, and a short FAQ.
+- [ARTICLES.md](ARTICLES.md): the 75 articles on bankstore.ai/articles, with dates, by-line, tags and the questions each one answers. Snapshot of 18 December 2026. No article text is copied. Six of them are BankStore's own announcements about its data.
+- [COMPARISONS.md](COMPARISONS.md): the 14 side-by-side provider comparison pages. No tables and no prices are copied.
+- `data/provider_founded.csv`: the founding year of 829 providers, as shown on their profile pages on 18 December 2026. The site stores a full date, but every value is 1 January, so only the year is meaningful. It is a separate file because `providers.csv` is generated from the catalogue.
+
 ## Typical questions the dataset answers
 
 - Which payment institutions in the UK support Faster Payments and SEPA?
 - Which providers in Singapore offer cross-border payment platforms?
 - Which acquirers hold an EMI licence in Cyprus?
 - Which providers work with stablecoins, and who regulates them?
+- What does acquirer, safeguarding, UBO or rolling reserve mean in payments?
 
 The dataset describes providers. It does not say whether a specific company will be approved. Approval depends on the company's jurisdiction, industry, ownership structure and volumes. [BankStore bank matching](https://bankstore.ai/bank-matching) checks that fit against a KYB profile before anyone applies.
 
@@ -81,6 +116,23 @@ BankStore keeps one catalogue record per provider. The record holds the provider
 
 Found a mistake? Open an issue with the provider name and a link to a public source. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Figures on bankstore.ai
+
+The bankstore.ai homepage shows rounded headline figures (checked on 18 December 2026). This dataset counts the records in one snapshot, so its numbers are exact and, for providers, a little lower.
+
+| Homepage figure | This dataset, snapshot of 15 December 2026 |
+|---|---|
+| Payment providers 1,400+ (also "1,400+ banks, EMIs and payment providers") | 1,379 providers in all four categories |
+| Banks 290+ | 288 in the Bank account category. It includes EMIs and other account providers, not only licensed banks (34 have `Bank` as primary licence) |
+| Acquirers 900+ | 897 in the Acquiring category |
+| Banks and payment providers in 90+ countries | 98 countries and territories |
+
+When you quote a count, use the dataset figure and its snapshot date. When you quote the homepage, say that it is BankStore's own rounded figure.
+
+### Differences with the live catalogue
+
+On 18 December 2026 the site's sitemap lists 1,394 profile pages under `bankstore.ai/banklist/`. This dataset has 1,379 records from the snapshot of 15 December 2026. All 1,379 slugs have a live profile page. The 15 profile pages that are not in the snapshot are: `herofintechs-limitada`, `reap`, `alipay`, `chapa`, `glocash`, `paymentasia`, `projecton-solutions`, `spectra-merchant-services`, `yintran`, `moneycollect`, `elebank`, `za-bank`, `carespay`, `ctopay`, `redotpay`. A later refresh may add them.
+
 ## Related resources
 
 - [BankStore](https://bankstore.ai): the AI bridge between banks and businesses globally
@@ -88,6 +140,7 @@ Found a mistake? Open an issue with the provider name and a link to a public sou
 - [Cross-border payments](https://bankstore.ai/cross-border-payments)
 - [Acquiring and payment method matching](https://bankstore.ai/acquiring-matching)
 - [Unified KYB profile](https://bankstore.ai/unified-kyb-profile)
+- [BankStore Glossary](https://bankstore.ai/glossary): the live version of the glossary in this repository
 - [Bank Index](https://bankindex.io): an index of financial institutions run by the BankStore team
 
 ## Licence

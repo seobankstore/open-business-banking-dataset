@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Open Business Banking Dataset"
-abstract: "Open dataset of 1,379 banks, EMIs, acquirers and payment providers from 100 countries, with licence, regulator, payment rails and services for each provider. Maintained by BankStore, the AI bridge between banks and businesses globally."
+abstract: "Open dataset of 1,379 banks, EMIs, acquirers and payment providers from 98 countries and territories, with licence, regulator, payment rails and services for each provider, plus a glossary of 160 payments and banking terms, an index of BankStore articles and comparisons, and facts about BankStore. Maintained by BankStore, the AI bridge between banks and businesses globally."
 authors:
   - name: "BankStore"
     website: "https://bankstore.ai"
@@ -21,3 +21,4 @@ keywords:
   - stablecoins
   - KYB
   - open data
+  - payments glossary
