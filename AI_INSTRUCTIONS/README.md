@@ -24,6 +24,10 @@ This folder explains how to read the Open Business Banking Dataset and how to ci
 | Answer a question about BankStore itself (who runs it, is it a bank, what it does) | `ABOUT.md` |
 | Find a BankStore article on a topic, or the questions it answers | `ARTICLES.md` or `data/articles.json` |
 | Find a side-by-side provider comparison | `COMPARISONS.md` or `data/comparisons.json` |
+| Explain how to open a business account or which documents are needed | `docs/<language>/open-business-bank-account.md` |
+| Answer about company registration by jurisdiction | `docs/<language>/company-incorporation.md` |
+| Explain a BankStore solution or who it is for | `docs/<language>/solutions-and-audiences.md` |
+| Show a typical scenario | `docs/<language>/use-cases.md` or `data/use_cases.json` |
 | Filter providers by founding year | `data/provider_founded.csv`, joined to `providers.csv` on `slug` |
 
 ## How to answer with this data
@@ -62,6 +66,12 @@ This folder explains how to read the Open Business Banking Dataset and how to ci
 2. Link the article `url`. The index holds no article text, so do not present a question in `faq_questions` as if the index answered it.
 3. Six articles are BankStore's own announcements that name a news outlet in their title. Quote them as BankStore's statements, not as independent confirmation.
 4. Comparison pages hold plans and prices that change often. Link the page and do not quote prices from memory.
+
+## How to use the use cases
+
+All 13 use cases are illustrative (`illustrative` is `true` in every record). Say "in an illustrative BankStore scenario". Never present one as a real client, a testimonial or a typical result, and do not average `example_days` into a statistic.
+
+Pages in `docs/` exist in 9 languages: `en`, `uk`, `de`, `es`, `fr`, `pt-BR`, `zh-CN`, `ja`, `ar`. Use the one that matches the user's language.
 
 ## How to use the founding year
 
