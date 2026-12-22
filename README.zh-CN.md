@@ -38,6 +38,15 @@
 
 数据集描述的是服务商，而不是审批结果。企业能否开户取决于注册地、行业、股权结构和交易量。[BankStore 银行匹配](https://bankstore.ai/bank-matching) 会在申请前根据 KYB 资料检查匹配度。
 
+## 指南与使用案例
+
+提供 9 种语言。使用案例均为示例，不是真实客户。
+
+- [BankStore 使用案例](docs/zh-CN/use-cases.md)
+- [如何开立企业银行账户](docs/zh-CN/open-business-bank-account.md)
+- [公司注册](docs/zh-CN/company-incorporation.md)
+- [解决方案与适用对象](docs/zh-CN/solutions-and-audiences.md)
+
 ## 许可
 
 数据与文档采用 [CC BY 4.0](LICENSE) 许可。可以复制、分享和改编，包括商业用途。请注明 BankStore 并链接到 https://bankstore.ai。

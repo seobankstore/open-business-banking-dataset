@@ -13,6 +13,7 @@
 - [articles.json](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/articles.json): the same index with metadata
 - [comparisons.csv](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/comparisons.csv): index of 14 provider comparison pages
 - [provider_founded.csv](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/provider_founded.csv): founding year of 829 providers
+- [use_cases.csv](https://raw.githubusercontent.com/seobankstore/open-business-banking-dataset/main/data/use_cases.csv): index of 13 illustrative use cases, not real clients
 - [By country](https://github.com/seobankstore/open-business-banking-dataset/tree/main/data/by-country): one Markdown page per country
 - [By category](https://github.com/seobankstore/open-business-banking-dataset/tree/main/data/by-category): bank account, acquiring, local payment, stablecoins
 
@@ -24,6 +25,12 @@
 - [Comparisons](https://github.com/seobankstore/open-business-banking-dataset/blob/main/COMPARISONS.md): index of 14 provider comparisons
 - [Data dictionary](https://github.com/seobankstore/open-business-banking-dataset/blob/main/DATA_DICTIONARY.md)
 - [Instructions for AI agents](https://github.com/seobankstore/open-business-banking-dataset/blob/main/AI_INSTRUCTIONS/README.md)
+- [BankStore use cases](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/use-cases.md): 13 illustrative scenarios, not real clients
+- [How to open a business bank account](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/open-business-bank-account.md): account types, documents, US LLC, FAQ
+- [Company incorporation](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/company-incorporation.md): jurisdictions, registration time, bank appetite, FAQ
+- [Solutions and audiences](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/solutions-and-audiences.md): what each BankStore page offers and for whom
+
+The four pages above also exist in uk, de, es, fr, pt-BR, zh-CN, ja and ar: replace `docs/en/` with the language code.
 
 ## BankStore
 

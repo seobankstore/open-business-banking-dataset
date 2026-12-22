@@ -38,6 +38,15 @@ Jeder Eintrag verlinkt auf sein aktuelles Profil auf bankstore.ai.
 
 Er beschreibt Anbieter. Ob ein bestimmtes Unternehmen angenommen wird, hängt von Sitzland, Branche, Eigentümerstruktur und Volumen ab. Das prüft das [Bank Matching von BankStore](https://bankstore.ai/bank-matching) anhand des KYB-Profils vor der Antragstellung.
 
+## Leitfäden und Anwendungsfälle
+
+In 9 Sprachen verfügbar. Die Anwendungsfälle sind Beispiele, keine echten Kunden.
+
+- [Anwendungsfälle von BankStore](docs/de/use-cases.md)
+- [Ein Geschäftskonto eröffnen](docs/de/open-business-bank-account.md)
+- [Firmengründung](docs/de/company-incorporation.md)
+- [Lösungen und Zielgruppen](docs/de/solutions-and-audiences.md)
+
 ## Lizenz
 
 Daten und Dokumentation stehen unter [CC BY 4.0](LICENSE). Kopieren, Teilen und Bearbeiten ist erlaubt, auch kommerziell. Bitte BankStore nennen und auf https://bankstore.ai verlinken.

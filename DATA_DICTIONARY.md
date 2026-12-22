@@ -1,6 +1,6 @@
 # Data dictionary
 
-Applies to `data/providers.csv`, `data/providers.json` and `data/providers.jsonl`. Other files are described further down: [founded years](#provider-founded-file), [glossary](#glossary-files), [articles](#articles-files), [comparisons](#comparisons-files). In the CSV, list fields are joined with `|`. In JSON and JSONL they are arrays.
+Applies to `data/providers.csv`, `data/providers.json` and `data/providers.jsonl`. Other files are described further down: [founded years](#provider-founded-file), [glossary](#glossary-files), [articles](#articles-files), [comparisons](#comparisons-files), [use cases](#use-cases-files). In the CSV, list fields are joined with `|`. In JSON and JSONL they are arrays.
 
 | Field | Type | Description | Example |
 |---|---|---|---|
@@ -127,6 +127,23 @@ Applies to `data/comparisons.csv`, `data/comparisons.json` and `data/comparisons
 | `url` | string | Live comparison page. | `https://bankstore.ai/compare/nium-vs-thunes` |
 | `date_modified` | date | Last-modified date in the site's sitemap. | `2026-11-16` |
 | `summary` | string | The page description published by BankStore. | |
+
+## Use cases files
+
+Applies to `data/use_cases.csv`, `data/use_cases.json` and `data/use_cases.jsonl`. Readable pages in 9 languages are in `docs/<language>/use-cases.md`. Snapshot of 22 December 2026, 13 use cases, taken from https://bankstore.ai/use-cases. **All of them are illustrative scenarios, not real clients.**
+
+| Field | Type | Description | Example |
+|---|---|---|---|
+| `slug` | string | Stable identifier. Also the last part of the page URL. | `uk-ecommerce-card-acquiring` |
+| `title` | string | Short description written for this repository, not the page title. | `A UK online shop that needed acquiring before peak season` |
+| `url` | string | Live use case page. | `https://bankstore.ai/use-cases/uk-ecommerce-card-acquiring` |
+| `date_published` | date | Date shown on the site. | `2026-10-28` |
+| `audience` | string | `Business`, `Startup`, `Fintech`, `VC fund` or `Investor`. | `Business` |
+| `product` | string | Product the company needed. | `Acquiring` |
+| `challenges` | list | What made the case hard. Joined with `\|` in the CSV. | `Chargeback history` |
+| `example_days` | integer | Days in the example. Not a promise or an average. | `9` |
+| `example_days_meaning` | string | What the days count: `first approval`, or `two accounts live` for one case. | `first approval` |
+| `illustrative` | boolean | `true` for every record. | `true` |
 
 ## Snapshot coverage
 

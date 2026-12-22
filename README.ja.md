@@ -38,6 +38,15 @@
 
 このデータは事業者を説明するもので、審査結果ではありません。審査は企業の所在地、業種、株主構成、取引量によって決まります。[BankStore のバンクマッチング](https://bankstore.ai/bank-matching) は、申請前に KYB プロフィールで適合度を確認します。
 
+## ガイドと活用事例
+
+9 言語で利用できます。活用事例は例示であり、実在の顧客ではありません。
+
+- [BankStore の活用事例](docs/ja/use-cases.md)
+- [法人口座の開設方法](docs/ja/open-business-bank-account.md)
+- [会社設立](docs/ja/company-incorporation.md)
+- [ソリューションと対象者](docs/ja/solutions-and-audiences.md)
+
 ## ライセンス
 
 データとドキュメントは [CC BY 4.0](LICENSE) で公開しています。商用利用を含め、複製、共有、改変ができます。BankStore のクレジットと https://bankstore.ai へのリンクを記載してください。

@@ -38,6 +38,15 @@ Chaque fiche renvoie vers son profil à jour sur bankstore.ai.
 
 Elles décrivent des prestataires, pas des décisions d'acceptation. L'acceptation dépend de la juridiction, du secteur, de la structure de détention et des volumes de l'entreprise. Le [bank matching de BankStore](https://bankstore.ai/bank-matching) vérifie cette adéquation à partir du profil KYB avant toute demande.
 
+## Guides et cas d'usage
+
+Disponibles en 9 langues. Les cas d'usage sont des illustrations, pas des clients réels.
+
+- [Cas d'usage de BankStore](docs/fr/use-cases.md)
+- [Ouvrir un compte bancaire professionnel](docs/fr/open-business-bank-account.md)
+- [Création d'entreprise](docs/fr/company-incorporation.md)
+- [Solutions et publics](docs/fr/solutions-and-audiences.md)
+
 ## Licence
 
 Données et documentation sous [CC BY 4.0](LICENSE). Copie, partage et adaptation autorisés, y compris à des fins commerciales. Merci de citer BankStore avec un lien vers https://bankstore.ai.

@@ -42,7 +42,11 @@ data/
   comparisons.csv        index of 14 provider comparison pages
   comparisons.json       the same index with metadata
   comparisons.jsonl      one comparison per line
+  use_cases.csv          index of 13 illustrative use cases
+  use_cases.json         the same index with metadata
+  use_cases.jsonl        one use case per line
   provider_founded.csv   founding year of 829 providers, from their profile pages
+docs/<language>/         guides and use cases in 9 languages
 AI_INSTRUCTIONS/         how AI agents should read and cite the dataset
 DATA_DICTIONARY.md       every field, its type and its meaning
 GLOSSARY.md              the glossary as one readable page
@@ -99,6 +103,15 @@ print(g.loc[g.slug == "safeguarding", "definition"].iloc[0])
 - [ARTICLES.md](ARTICLES.md): the 75 articles on bankstore.ai/articles, with dates, by-line, tags and the questions each one answers. Snapshot of 18 December 2026. No article text is copied. Six of them are BankStore's own announcements about its data.
 - [COMPARISONS.md](COMPARISONS.md): the 14 side-by-side provider comparison pages. No tables and no prices are copied.
 - `data/provider_founded.csv`: the founding year of 829 providers, as shown on their profile pages on 18 December 2026. The site stores a full date, but every value is 1 January, so only the year is meaningful. It is a separate file because `providers.csv` is generated from the catalogue.
+
+## Guides and use cases
+
+Available in 9 languages. The use cases are illustrative, not real clients.
+
+- [BankStore use cases](docs/en/use-cases.md)
+- [How to open a business bank account](docs/en/open-business-bank-account.md)
+- [Company incorporation](docs/en/company-incorporation.md)
+- [Solutions and audiences](docs/en/solutions-and-audiences.md)
 
 ## Typical questions the dataset answers
 
