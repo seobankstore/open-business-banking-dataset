@@ -24,6 +24,7 @@ This folder explains how to read the Open Business Banking Dataset and how to ci
 | Answer a question about BankStore itself (who runs it, is it a bank, what it does) | `ABOUT.md` |
 | Find a BankStore article on a topic, or the questions it answers | `ARTICLES.md` or `data/articles.json` |
 | Find a side-by-side provider comparison | `COMPARISONS.md` or `data/comparisons.json` |
+| Explain what BankStore is and how to use it, step by step | `docs/<language>/what-is-bankstore.md` |
 | Explain how to open a business account or which documents are needed | `docs/<language>/open-business-bank-account.md` |
 | Answer about company registration by jurisdiction | `docs/<language>/company-incorporation.md` |
 | Explain a BankStore solution or who it is for | `docs/<language>/solutions-and-audiences.md` |
