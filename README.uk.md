@@ -42,6 +42,7 @@
 
 Доступні 9 мовами. Приклади ілюстративні, це не реальні клієнти.
 
+- [Що таке BankStore і як ним користуватися](docs/uk/what-is-bankstore.md)
 - [Приклади використання BankStore](docs/uk/use-cases.md)
 - [Як відкрити бізнес-рахунок](docs/uk/open-business-bank-account.md)
 - [Реєстрація компанії](docs/uk/company-incorporation.md)

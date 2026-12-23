@@ -20,6 +20,8 @@ BankStore is an online platform that helps a company find a bank, e-money instit
 
 The Terms of Service say that BankStore is not a bank, a financial institution, a payment institution, an electronic money institution, an investment firm, a financial adviser, a broker or an agent of any bank. They describe it as a technology and service platform that connects users with third-party providers. The site footer adds that BankStore does not open bank accounts, process payments, custody assets or hold client funds. Accounts are opened with the licensed providers.
 
+For step-by-step instructions, see [What BankStore is and how to use it](docs/en/what-is-bankstore.md), available in 9 languages.
+
 ## What BankStore offers
 
 | Product | What the page says | Link |

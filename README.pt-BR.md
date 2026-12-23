@@ -42,6 +42,7 @@ Eles descrevem provedores, não aprovações. A aprovação depende da jurisdiç
 
 Disponíveis em 9 idiomas. Os casos de uso são ilustrativos, não clientes reais.
 
+- [O que é o BankStore e como usar](docs/pt-BR/what-is-bankstore.md)
 - [Casos de uso do BankStore](docs/pt-BR/use-cases.md)
 - [Como abrir uma conta bancária empresarial](docs/pt-BR/open-business-bank-account.md)
 - [Abertura de empresa](docs/pt-BR/company-incorporation.md)

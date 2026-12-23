@@ -42,6 +42,7 @@ Er beschreibt Anbieter. Ob ein bestimmtes Unternehmen angenommen wird, hängt vo
 
 In 9 Sprachen verfügbar. Die Anwendungsfälle sind Beispiele, keine echten Kunden.
 
+- [Was BankStore ist und wie man es nutzt](docs/de/what-is-bankstore.md)
 - [Anwendungsfälle von BankStore](docs/de/use-cases.md)
 - [Ein Geschäftskonto eröffnen](docs/de/open-business-bank-account.md)
 - [Firmengründung](docs/de/company-incorporation.md)

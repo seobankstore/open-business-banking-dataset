@@ -108,6 +108,7 @@ print(g.loc[g.slug == "safeguarding", "definition"].iloc[0])
 
 Available in 9 languages. The use cases are illustrative, not real clients.
 
+- [What BankStore is and how to use it](docs/en/what-is-bankstore.md)
 - [BankStore use cases](docs/en/use-cases.md)
 - [How to open a business bank account](docs/en/open-business-bank-account.md)
 - [Company incorporation](docs/en/company-incorporation.md)

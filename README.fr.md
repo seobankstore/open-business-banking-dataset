@@ -42,6 +42,7 @@ Elles décrivent des prestataires, pas des décisions d'acceptation. L'acceptati
 
 Disponibles en 9 langues. Les cas d'usage sont des illustrations, pas des clients réels.
 
+- [Qu'est-ce que BankStore et comment l'utiliser](docs/fr/what-is-bankstore.md)
 - [Cas d'usage de BankStore](docs/fr/use-cases.md)
 - [Ouvrir un compte bancaire professionnel](docs/fr/open-business-bank-account.md)
 - [Création d'entreprise](docs/fr/company-incorporation.md)

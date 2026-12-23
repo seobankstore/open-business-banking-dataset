@@ -25,12 +25,13 @@
 - [Comparisons](https://github.com/seobankstore/open-business-banking-dataset/blob/main/COMPARISONS.md): index of 14 provider comparisons
 - [Data dictionary](https://github.com/seobankstore/open-business-banking-dataset/blob/main/DATA_DICTIONARY.md)
 - [Instructions for AI agents](https://github.com/seobankstore/open-business-banking-dataset/blob/main/AI_INSTRUCTIONS/README.md)
+- [What BankStore is and how to use it](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/what-is-bankstore.md): who runs it, seven steps from matching to account management, statuses, FAQ
 - [BankStore use cases](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/use-cases.md): 13 illustrative scenarios, not real clients
 - [How to open a business bank account](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/open-business-bank-account.md): account types, documents, US LLC, FAQ
 - [Company incorporation](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/company-incorporation.md): jurisdictions, registration time, bank appetite, FAQ
 - [Solutions and audiences](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/solutions-and-audiences.md): what each BankStore page offers and for whom
 
-The four pages above also exist in uk, de, es, fr, pt-BR, zh-CN, ja and ar: replace `docs/en/` with the language code.
+The five pages above also exist in uk, de, es, fr, pt-BR, zh-CN, ja and ar: replace `docs/en/` with the language code.
 
 ## BankStore
 

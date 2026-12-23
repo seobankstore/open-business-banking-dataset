@@ -42,6 +42,7 @@ Describen proveedores, no aprobaciones. La aprobación de una empresa depende de
 
 Disponibles en 9 idiomas. Los casos de uso son ilustrativos, no clientes reales.
 
+- [Qué es BankStore y cómo usarlo](docs/es/what-is-bankstore.md)
 - [Casos de uso de BankStore](docs/es/use-cases.md)
 - [Cómo abrir una cuenta bancaria de empresa](docs/es/open-business-bank-account.md)
 - [Constitución de empresas](docs/es/company-incorporation.md)

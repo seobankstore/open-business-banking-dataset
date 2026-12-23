@@ -44,6 +44,7 @@
 
 متاحة بتسع لغات. حالات الاستخدام توضيحية وليست لعملاء حقيقيين.
 
+- [ما هي BankStore وكيف تستخدمها](docs/ar/what-is-bankstore.md)
 - [حالات استخدام BankStore](docs/ar/use-cases.md)
 - [كيف تفتح حسابًا مصرفيًا للشركة](docs/ar/open-business-bank-account.md)
 - [تأسيس الشركات](docs/ar/company-incorporation.md)

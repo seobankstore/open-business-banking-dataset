@@ -42,6 +42,7 @@
 
 提供 9 种语言。使用案例均为示例，不是真实客户。
 
+- [什么是 BankStore 以及如何使用](docs/zh-CN/what-is-bankstore.md)
 - [BankStore 使用案例](docs/zh-CN/use-cases.md)
 - [如何开立企业银行账户](docs/zh-CN/open-business-bank-account.md)
 - [公司注册](docs/zh-CN/company-incorporation.md)

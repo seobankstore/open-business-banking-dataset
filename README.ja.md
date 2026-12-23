@@ -42,6 +42,7 @@
 
 9 言語で利用できます。活用事例は例示であり、実在の顧客ではありません。
 
+- [BankStore とは何か、その使い方](docs/ja/what-is-bankstore.md)
 - [BankStore の活用事例](docs/ja/use-cases.md)
 - [法人口座の開設方法](docs/ja/open-business-bank-account.md)
 - [会社設立](docs/ja/company-incorporation.md)
