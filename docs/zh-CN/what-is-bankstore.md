@@ -91,7 +91,7 @@ BankStore.ai 由 BNKSTORE LTD 运营，该公司在英格兰和威尔士注册�
 
 **如何联系 BankStore？**
 
-在 bankstore.ai 预约通话，或发送邮件至 finance@bankstore.ai。
+在 bankstore.ai 预约通话，或发送邮件至 support@bankstore.ai。
 
 ---
 
