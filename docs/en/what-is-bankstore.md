@@ -91,7 +91,7 @@ This repository holds no prices. See the current terms on bankstore.ai.
 
 **How do I contact BankStore?**
 
-Book a call on bankstore.ai or write to finance@bankstore.ai.
+Book a call on bankstore.ai or write to support@bankstore.ai.
 
 ---
 
