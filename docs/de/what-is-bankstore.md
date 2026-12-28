@@ -91,7 +91,7 @@ Dieses Repository enthält keine Preise. Aktuelle Bedingungen stehen auf banksto
 
 **Wie erreiche ich BankStore?**
 
-Buchen Sie einen Anruf auf bankstore.ai oder schreiben Sie an finance@bankstore.ai.
+Buchen Sie einen Anruf auf bankstore.ai oder schreiben Sie an support@bankstore.ai.
 
 ---
 
