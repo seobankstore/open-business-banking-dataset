@@ -91,7 +91,7 @@ Este repositório não contém preços. As condições atuais estão em bankstor
 
 **Como falar com o BankStore?**
 
-Agende uma ligação em bankstore.ai ou escreva para finance@bankstore.ai.
+Agende uma ligação em bankstore.ai ou escreva para support@bankstore.ai.
 
 ---
 
