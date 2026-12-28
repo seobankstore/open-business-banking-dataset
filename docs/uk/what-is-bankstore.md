@@ -91,7 +91,7 @@ BankStore є онлайн-платформою, яка допомагає ком
 
 **Як зв'язатися з BankStore?**
 
-Забронюйте дзвінок на bankstore.ai або напишіть на finance@bankstore.ai.
+Забронюйте дзвінок на bankstore.ai або напишіть на support@bankstore.ai.
 
 ---
 
