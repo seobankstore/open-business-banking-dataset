@@ -91,7 +91,7 @@ BankStore.ai は、イングランドおよびウェールズで登記された 
 
 **BankStore への連絡方法は？**
 
-bankstore.ai で通話を予約するか、finance@bankstore.ai にメールしてください。
+bankstore.ai で通話を予約するか、support@bankstore.ai にメールしてください。
 
 ---
 
