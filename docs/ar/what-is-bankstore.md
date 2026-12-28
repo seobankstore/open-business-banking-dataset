@@ -93,7 +93,7 @@
 
 **كيف أتواصل مع BankStore؟**
 
-احجز مكالمة عبر bankstore.ai أو اكتب إلى finance@bankstore.ai.
+احجز مكالمة عبر bankstore.ai أو اكتب إلى support@bankstore.ai.
 
 ---
 
