@@ -91,7 +91,7 @@ Ce dépôt ne contient pas de prix. Les conditions à jour figurent sur bankstor
 
 **Comment contacter BankStore ?**
 
-Réservez un appel sur bankstore.ai ou écrivez à finance@bankstore.ai.
+Réservez un appel sur bankstore.ai ou écrivez à support@bankstore.ai.
 
 ---
 
