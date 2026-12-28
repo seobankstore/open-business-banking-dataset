@@ -47,6 +47,12 @@ Disponibles en 9 idiomas. Los casos de uso son ilustrativos, no clientes reales.
 - [Cómo abrir una cuenta bancaria de empresa](docs/es/open-business-bank-account.md)
 - [Constitución de empresas](docs/es/company-incorporation.md)
 - [Soluciones y públicos](docs/es/solutions-and-audiences.md)
+- [Cómo preparar un perfil KYB y mantenerlo al día](docs/es/prepare-kyb-profile.md)
+- [Qué hacer si devuelven o rechazan una solicitud](docs/es/application-returned-or-rejected.md)
+- [Seguridad: quién ve sus documentos](docs/es/document-security.md)
+- [Cómo usar el asistente BankS](docs/es/banks-assistant.md)
+- [Cómo reunir todas las cuentas en un solo panel](docs/es/connect-all-accounts.md)
+- [Para bancos y proveedores: cómo ser socio](docs/es/become-a-partner.md)
 
 ## Licencia
 

@@ -30,8 +30,14 @@
 - [How to open a business bank account](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/open-business-bank-account.md): account types, documents, US LLC, FAQ
 - [Company incorporation](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/company-incorporation.md): jurisdictions, registration time, bank appetite, FAQ
 - [Solutions and audiences](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/solutions-and-audiences.md): what each BankStore page offers and for whom
+- [How to prepare a KYB profile and keep it current](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/prepare-kyb-profile.md): what to collect, steps, how to keep it current
+- [What to do if an application is returned or rejected](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/application-returned-or-rejected.md): returned items, refusal, parallel applications
+- [Security: who sees your documents](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/document-security.md): who gets access, sharing log, retention, data requests
+- [How to use the BankS assistant](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/banks-assistant.md): modes, example questions, match percentage, human help
+- [How to connect all accounts in one dashboard](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/connect-all-accounts.md): automatic, Open Banking and manual connection, read-only limits
+- [For banks and providers: how to become a partner](https://github.com/seobankstore/open-business-banking-dataset/blob/main/docs/en/become-a-partner.md): who can join, four steps, who decides
 
-The five pages above also exist in uk, de, es, fr, pt-BR, zh-CN, ja and ar: replace `docs/en/` with the language code.
+The eleven pages above also exist in uk, de, es, fr, pt-BR, zh-CN, ja and ar: replace `docs/en/` with the language code.
 
 ## BankStore
 

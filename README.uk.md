@@ -47,6 +47,12 @@
 - [Як відкрити бізнес-рахунок](docs/uk/open-business-bank-account.md)
 - [Реєстрація компанії](docs/uk/company-incorporation.md)
 - [Рішення та аудиторії](docs/uk/solutions-and-audiences.md)
+- [Як підготувати KYB-профіль і тримати його актуальним](docs/uk/prepare-kyb-profile.md)
+- [Що робити, якщо заявку повернули або відхилили](docs/uk/application-returned-or-rejected.md)
+- [Безпека: хто бачить ваші документи](docs/uk/document-security.md)
+- [Як користуватися помічником BankS](docs/uk/banks-assistant.md)
+- [Як підключити всі рахунки в один кабінет](docs/uk/connect-all-accounts.md)
+- [Для банків і провайдерів: як стати партнером](docs/uk/become-a-partner.md)
 
 ## Ліцензія
 

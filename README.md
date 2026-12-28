@@ -113,6 +113,12 @@ Available in 9 languages. The use cases are illustrative, not real clients.
 - [How to open a business bank account](docs/en/open-business-bank-account.md)
 - [Company incorporation](docs/en/company-incorporation.md)
 - [Solutions and audiences](docs/en/solutions-and-audiences.md)
+- [How to prepare a KYB profile and keep it current](docs/en/prepare-kyb-profile.md)
+- [What to do if an application is returned or rejected](docs/en/application-returned-or-rejected.md)
+- [Security: who sees your documents](docs/en/document-security.md)
+- [How to use the BankS assistant](docs/en/banks-assistant.md)
+- [How to connect all accounts in one dashboard](docs/en/connect-all-accounts.md)
+- [For banks and providers: how to become a partner](docs/en/become-a-partner.md)
 
 ## Typical questions the dataset answers
 

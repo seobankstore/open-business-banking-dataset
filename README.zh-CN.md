@@ -47,6 +47,12 @@
 - [如何开立企业银行账户](docs/zh-CN/open-business-bank-account.md)
 - [公司注册](docs/zh-CN/company-incorporation.md)
 - [解决方案与适用对象](docs/zh-CN/solutions-and-audiences.md)
+- [如何准备 KYB 资料并保持更新](docs/zh-CN/prepare-kyb-profile.md)
+- [申请被退回或被拒绝怎么办](docs/zh-CN/application-returned-or-rejected.md)
+- [安全：谁能看到您的文件](docs/zh-CN/document-security.md)
+- [如何使用 BankS 助手](docs/zh-CN/banks-assistant.md)
+- [如何在一个控制台中连接所有账户](docs/zh-CN/connect-all-accounts.md)
+- [面向银行和机构：如何成为合作伙伴](docs/zh-CN/become-a-partner.md)
 
 ## 许可
 

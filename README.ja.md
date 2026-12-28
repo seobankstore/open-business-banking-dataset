@@ -47,6 +47,12 @@
 - [法人口座の開設方法](docs/ja/open-business-bank-account.md)
 - [会社設立](docs/ja/company-incorporation.md)
 - [ソリューションと対象者](docs/ja/solutions-and-audiences.md)
+- [KYB プロフィールの準備と更新の方法](docs/ja/prepare-kyb-profile.md)
+- [申請が差し戻された場合、断られた場合の対応](docs/ja/application-returned-or-rejected.md)
+- [セキュリティ：書類を見られるのは誰か](docs/ja/document-security.md)
+- [アシスタント BankS の使い方](docs/ja/banks-assistant.md)
+- [すべての口座を 1 つのダッシュボードにまとめる方法](docs/ja/connect-all-accounts.md)
+- [銀行と事業者の方へ：パートナーになる方法](docs/ja/become-a-partner.md)
 
 ## ライセンス
 

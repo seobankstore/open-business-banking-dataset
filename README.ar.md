@@ -49,6 +49,12 @@
 - [كيف تفتح حسابًا مصرفيًا للشركة](docs/ar/open-business-bank-account.md)
 - [تأسيس الشركات](docs/ar/company-incorporation.md)
 - [الحلول والفئات](docs/ar/solutions-and-audiences.md)
+- [كيف تُعد ملف KYB وتبقيه محدّثًا](docs/ar/prepare-kyb-profile.md)
+- [ماذا تفعل إذا أُعيد طلبك أو رُفض](docs/ar/application-returned-or-rejected.md)
+- [الأمان: من يرى مستنداتك](docs/ar/document-security.md)
+- [كيف تستخدم المساعد BankS](docs/ar/banks-assistant.md)
+- [كيف تربط كل حساباتك في لوحة تحكم واحدة](docs/ar/connect-all-accounts.md)
+- [للبنوك والمزودين: كيف تصبح شريكًا](docs/ar/become-a-partner.md)
 
 ## الترخيص
 

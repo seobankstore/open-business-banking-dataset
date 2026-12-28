@@ -47,6 +47,12 @@ Disponíveis em 9 idiomas. Os casos de uso são ilustrativos, não clientes reai
 - [Como abrir uma conta bancária empresarial](docs/pt-BR/open-business-bank-account.md)
 - [Abertura de empresa](docs/pt-BR/company-incorporation.md)
 - [Soluções e públicos](docs/pt-BR/solutions-and-audiences.md)
+- [Como preparar um perfil KYB e mantê-lo atualizado](docs/pt-BR/prepare-kyb-profile.md)
+- [O que fazer se um pedido for devolvido ou recusado](docs/pt-BR/application-returned-or-rejected.md)
+- [Segurança: quem vê seus documentos](docs/pt-BR/document-security.md)
+- [Como usar o assistente BankS](docs/pt-BR/banks-assistant.md)
+- [Como reunir todas as contas em um só painel](docs/pt-BR/connect-all-accounts.md)
+- [Para bancos e provedores: como se tornar parceiro](docs/pt-BR/become-a-partner.md)
 
 ## Licença
 

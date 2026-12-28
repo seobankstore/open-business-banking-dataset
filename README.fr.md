@@ -47,6 +47,12 @@ Disponibles en 9 langues. Les cas d'usage sont des illustrations, pas des client
 - [Ouvrir un compte bancaire professionnel](docs/fr/open-business-bank-account.md)
 - [Création d'entreprise](docs/fr/company-incorporation.md)
 - [Solutions et publics](docs/fr/solutions-and-audiences.md)
+- [Préparer un profil KYB et le tenir à jour](docs/fr/prepare-kyb-profile.md)
+- [Que faire si une demande est renvoyée ou refusée](docs/fr/application-returned-or-rejected.md)
+- [Sécurité : qui voit vos documents](docs/fr/document-security.md)
+- [Utiliser l'assistant BankS](docs/fr/banks-assistant.md)
+- [Réunir tous ses comptes dans un seul tableau de bord](docs/fr/connect-all-accounts.md)
+- [Banques et prestataires : devenir partenaire](docs/fr/become-a-partner.md)
 
 ## Licence
 

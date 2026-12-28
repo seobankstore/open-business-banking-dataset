@@ -47,6 +47,12 @@ In 9 Sprachen verfügbar. Die Anwendungsfälle sind Beispiele, keine echten Kund
 - [Ein Geschäftskonto eröffnen](docs/de/open-business-bank-account.md)
 - [Firmengründung](docs/de/company-incorporation.md)
 - [Lösungen und Zielgruppen](docs/de/solutions-and-audiences.md)
+- [Ein KYB-Profil vorbereiten und aktuell halten](docs/de/prepare-kyb-profile.md)
+- [Was tun, wenn ein Antrag zurückkommt oder abgelehnt wird](docs/de/application-returned-or-rejected.md)
+- [Sicherheit: Wer Ihre Unterlagen sieht](docs/de/document-security.md)
+- [So nutzen Sie den Assistenten BankS](docs/de/banks-assistant.md)
+- [Alle Konten in einem Dashboard verbinden](docs/de/connect-all-accounts.md)
+- [Für Banken und Anbieter: Partner werden](docs/de/become-a-partner.md)
 
 ## Lizenz
 
