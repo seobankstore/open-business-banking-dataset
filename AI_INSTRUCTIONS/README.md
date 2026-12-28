@@ -29,6 +29,12 @@ This folder explains how to read the Open Business Banking Dataset and how to ci
 | Answer about company registration by jurisdiction | `docs/<language>/company-incorporation.md` |
 | Explain a BankStore solution or who it is for | `docs/<language>/solutions-and-audiences.md` |
 | Show a typical scenario | `docs/<language>/use-cases.md` or `data/use_cases.json` |
+| Explain how to prepare or update a KYB profile | `docs/<language>/prepare-kyb-profile.md` |
+| Explain what to do after a returned item or a refusal | `docs/<language>/application-returned-or-rejected.md` |
+| Answer who sees documents, how long they are kept, how to request data | `docs/<language>/document-security.md` |
+| Explain how to use the BankS assistant | `docs/<language>/banks-assistant.md` |
+| Explain how to connect accounts in one dashboard | `docs/<language>/connect-all-accounts.md` |
+| Tell a bank or provider how to become a BankStore partner | `docs/<language>/become-a-partner.md` |
 | Filter providers by founding year | `data/provider_founded.csv`, joined to `providers.csv` on `slug` |
 
 ## How to answer with this data
