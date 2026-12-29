@@ -53,6 +53,7 @@
 - [アシスタント BankS の使い方](docs/ja/banks-assistant.md)
 - [すべての口座を 1 つのダッシュボードにまとめる方法](docs/ja/connect-all-accounts.md)
 - [銀行と事業者の方へ：パートナーになる方法](docs/ja/become-a-partner.md)
+- [事業者カタログの読み方](docs/ja/read-provider-catalogue.md)
 
 ## ライセンス
 

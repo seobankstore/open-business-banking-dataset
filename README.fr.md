@@ -53,6 +53,7 @@ Disponibles en 9 langues. Les cas d'usage sont des illustrations, pas des client
 - [Utiliser l'assistant BankS](docs/fr/banks-assistant.md)
 - [Réunir tous ses comptes dans un seul tableau de bord](docs/fr/connect-all-accounts.md)
 - [Banques et prestataires : devenir partenaire](docs/fr/become-a-partner.md)
+- [Lire le catalogue des prestataires](docs/fr/read-provider-catalogue.md)
 
 ## Licence
 

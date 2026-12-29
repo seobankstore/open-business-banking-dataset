@@ -53,6 +53,7 @@
 - [Як користуватися помічником BankS](docs/uk/banks-assistant.md)
 - [Як підключити всі рахунки в один кабінет](docs/uk/connect-all-accounts.md)
 - [Для банків і провайдерів: як стати партнером](docs/uk/become-a-partner.md)
+- [Як читати каталог провайдерів](docs/uk/read-provider-catalogue.md)
 
 ## Ліцензія
 

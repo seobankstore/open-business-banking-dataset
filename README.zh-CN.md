@@ -53,6 +53,7 @@
 - [如何使用 BankS 助手](docs/zh-CN/banks-assistant.md)
 - [如何在一个控制台中连接所有账户](docs/zh-CN/connect-all-accounts.md)
 - [面向银行和机构：如何成为合作伙伴](docs/zh-CN/become-a-partner.md)
+- [如何看懂机构目录](docs/zh-CN/read-provider-catalogue.md)
 
 ## 许可
 

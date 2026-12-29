@@ -55,6 +55,7 @@
 - [كيف تستخدم المساعد BankS](docs/ar/banks-assistant.md)
 - [كيف تربط كل حساباتك في لوحة تحكم واحدة](docs/ar/connect-all-accounts.md)
 - [للبنوك والمزودين: كيف تصبح شريكًا](docs/ar/become-a-partner.md)
+- [كيف تقرأ دليل المزودين](docs/ar/read-provider-catalogue.md)
 
 ## الترخيص
 

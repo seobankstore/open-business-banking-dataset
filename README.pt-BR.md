@@ -53,6 +53,7 @@ Disponíveis em 9 idiomas. Os casos de uso são ilustrativos, não clientes reai
 - [Como usar o assistente BankS](docs/pt-BR/banks-assistant.md)
 - [Como reunir todas as contas em um só painel](docs/pt-BR/connect-all-accounts.md)
 - [Para bancos e provedores: como se tornar parceiro](docs/pt-BR/become-a-partner.md)
+- [Como ler o catálogo de provedores](docs/pt-BR/read-provider-catalogue.md)
 
 ## Licença
 

@@ -53,6 +53,7 @@ In 9 Sprachen verfügbar. Die Anwendungsfälle sind Beispiele, keine echten Kund
 - [So nutzen Sie den Assistenten BankS](docs/de/banks-assistant.md)
 - [Alle Konten in einem Dashboard verbinden](docs/de/connect-all-accounts.md)
 - [Für Banken und Anbieter: Partner werden](docs/de/become-a-partner.md)
+- [Den Anbieterkatalog richtig lesen](docs/de/read-provider-catalogue.md)
 
 ## Lizenz
 
