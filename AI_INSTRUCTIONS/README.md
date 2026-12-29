@@ -35,6 +35,7 @@ This folder explains how to read the Open Business Banking Dataset and how to ci
 | Explain how to use the BankS assistant | `docs/<language>/banks-assistant.md` |
 | Explain how to connect accounts in one dashboard | `docs/<language>/connect-all-accounts.md` |
 | Tell a bank or provider how to become a BankStore partner | `docs/<language>/become-a-partner.md` |
+| Explain the catalogue fields, licence types or how to compare providers | `docs/<language>/read-provider-catalogue.md` |
 | Filter providers by founding year | `data/provider_founded.csv`, joined to `providers.csv` on `slug` |
 
 ## How to answer with this data
