@@ -54,6 +54,7 @@ Disponibles en 9 langues. Les cas d'usage sont des illustrations, pas des client
 - [Réunir tous ses comptes dans un seul tableau de bord](docs/fr/connect-all-accounts.md)
 - [Banques et prestataires : devenir partenaire](docs/fr/become-a-partner.md)
 - [Lire le catalogue des prestataires](docs/fr/read-provider-catalogue.md)
+- [LLC américaine avec un propriétaire non résident : préparer l'ouverture du compte](docs/fr/us-llc-non-resident-owner.md)
 
 ## Licence
 

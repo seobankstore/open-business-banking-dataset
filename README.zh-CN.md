@@ -54,6 +54,7 @@
 - [如何在一个控制台中连接所有账户](docs/zh-CN/connect-all-accounts.md)
 - [面向银行和机构：如何成为合作伙伴](docs/zh-CN/become-a-partner.md)
 - [如何看懂机构目录](docs/zh-CN/read-provider-catalogue.md)
+- [所有人为非居民的美国 LLC：如何为开户做准备](docs/zh-CN/us-llc-non-resident-owner.md)
 
 ## 许可
 

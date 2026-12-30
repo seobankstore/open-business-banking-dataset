@@ -54,6 +54,7 @@ Disponíveis em 9 idiomas. Os casos de uso são ilustrativos, não clientes reai
 - [Como reunir todas as contas em um só painel](docs/pt-BR/connect-all-accounts.md)
 - [Para bancos e provedores: como se tornar parceiro](docs/pt-BR/become-a-partner.md)
 - [Como ler o catálogo de provedores](docs/pt-BR/read-provider-catalogue.md)
+- [LLC nos EUA com dono não residente: como se preparar para abrir a conta](docs/pt-BR/us-llc-non-resident-owner.md)
 
 ## Licença
 

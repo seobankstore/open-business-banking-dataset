@@ -56,6 +56,7 @@
 - [كيف تربط كل حساباتك في لوحة تحكم واحدة](docs/ar/connect-all-accounts.md)
 - [للبنوك والمزودين: كيف تصبح شريكًا](docs/ar/become-a-partner.md)
 - [كيف تقرأ دليل المزودين](docs/ar/read-provider-catalogue.md)
+- [شركة LLC أمريكية يملكها غير مقيم: كيف تستعد لفتح الحساب](docs/ar/us-llc-non-resident-owner.md)
 
 ## الترخيص
 

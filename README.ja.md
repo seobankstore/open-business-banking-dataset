@@ -54,6 +54,7 @@
 - [すべての口座を 1 つのダッシュボードにまとめる方法](docs/ja/connect-all-accounts.md)
 - [銀行と事業者の方へ：パートナーになる方法](docs/ja/become-a-partner.md)
 - [事業者カタログの読み方](docs/ja/read-provider-catalogue.md)
+- [非居住者が所有する米国 LLC：口座開設の準備](docs/ja/us-llc-non-resident-owner.md)
 
 ## ライセンス
 

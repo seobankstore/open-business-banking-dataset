@@ -120,6 +120,7 @@ Available in 9 languages. The use cases are illustrative, not real clients.
 - [How to connect all accounts in one dashboard](docs/en/connect-all-accounts.md)
 - [For banks and providers: how to become a partner](docs/en/become-a-partner.md)
 - [How to read the provider catalogue](docs/en/read-provider-catalogue.md)
+- [US LLC with a non-resident owner: how to prepare for a bank account](docs/en/us-llc-non-resident-owner.md)
 
 ## Typical questions the dataset answers
 

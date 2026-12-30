@@ -54,6 +54,7 @@ In 9 Sprachen verfügbar. Die Anwendungsfälle sind Beispiele, keine echten Kund
 - [Alle Konten in einem Dashboard verbinden](docs/de/connect-all-accounts.md)
 - [Für Banken und Anbieter: Partner werden](docs/de/become-a-partner.md)
 - [Den Anbieterkatalog richtig lesen](docs/de/read-provider-catalogue.md)
+- [US-LLC mit nicht ansässigem Eigentümer: Vorbereitung auf das Bankkonto](docs/de/us-llc-non-resident-owner.md)
 
 ## Lizenz
 

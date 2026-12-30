@@ -54,6 +54,7 @@
 - [Як підключити всі рахунки в один кабінет](docs/uk/connect-all-accounts.md)
 - [Для банків і провайдерів: як стати партнером](docs/uk/become-a-partner.md)
 - [Як читати каталог провайдерів](docs/uk/read-provider-catalogue.md)
+- [LLC у США з власником-нерезидентом: як підготуватися до відкриття рахунку](docs/uk/us-llc-non-resident-owner.md)
 
 ## Ліцензія
 
